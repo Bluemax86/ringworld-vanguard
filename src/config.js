@@ -1,16 +1,18 @@
+const BASE = import.meta.env.BASE_URL;
+
 export const ASSET_PATHS = {
-  skybox: '/assets/ringworld_skybox.png',
-  terrainColor: '/assets/terrain_grass_moss.png',
-  terrainNormal: '/assets/terrain_grass_moss_normal.png',
-  monolithColor: '/assets/forerunner_metal.png',
-  monolithNormal: '/assets/forerunner_metal_normal.png',
-  armorColor: '/assets/armor_olive_drab.png',
-  glyphWallColor: '/assets/alien_glyph_wall.png',
-  glyphWallNormal: '/assets/alien_glyph_wall_normal.png',
-  chamberFloorColor: '/assets/alien_chamber_floor.png',
-  hudReticle: '/assets/hud_reticle.png',
-  hudShieldIcon: '/assets/hud_shield_icon.png',
-  hudRifleIcon: '/assets/hud_rifle_icon.png',
+  skybox: `${BASE}assets/ringworld_skybox.png`,
+  terrainColor: `${BASE}assets/terrain_grass_moss.png`,
+  terrainNormal: `${BASE}assets/terrain_grass_moss_normal.png`,
+  monolithColor: `${BASE}assets/forerunner_metal.png`,
+  monolithNormal: `${BASE}assets/forerunner_metal_normal.png`,
+  armorColor: `${BASE}assets/armor_olive_drab.png`,
+  glyphWallColor: `${BASE}assets/alien_glyph_wall.png`,
+  glyphWallNormal: `${BASE}assets/alien_glyph_wall_normal.png`,
+  chamberFloorColor: `${BASE}assets/alien_chamber_floor.png`,
+  hudReticle: `${BASE}assets/hud_reticle.png`,
+  hudShieldIcon: `${BASE}assets/hud_shield_icon.png`,
+  hudRifleIcon: `${BASE}assets/hud_rifle_icon.png`,
 };
 
 export const WORLD_RADIUS = 195;
